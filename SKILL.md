@@ -1,6 +1,6 @@
 ---
 name: muse-beginner-pack
-description: Beginner working agreements for a new Muse user. Use on first setup and in every conversation afterwards: learn the user's preferences once, communicate in plain language, finish delegated work end to end, remember what matters, verify changing facts at the source, protect privacy, and only connect accounts or install tools when needed.
+description: "Beginner working agreements for a new Muse user. Use on first setup and in every conversation afterwards: learn the user's preferences once, communicate in plain language, finish delegated work end to end, remember what matters, verify changing facts at the source, protect privacy, and only connect accounts or install tools when needed."
 ---
 
 # Muse Beginner Pack
